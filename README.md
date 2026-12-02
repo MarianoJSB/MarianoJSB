@@ -28,6 +28,7 @@ If you want you can see my web portfolio where you can interact with some of the
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)
 ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat-square&logo=windows-terminal&logoColor=white)
 
+
 <h2 align="left">📊 Github stats:</h2>
 <br>
 <p align="center">
