@@ -6,7 +6,6 @@ If you want you can see my web portfolio where you can interact with some of the
 
 [Portfolio](https://marianojsb.github.io/)
 </p>
-
 [![](https://visitcount.itsvg.in/api?id=MarianoJSB&icon=0&color=8)](https://visitcount.itsvg.in)
 
 <h2 align="left">💻 Technologies and Tools:</h2>
